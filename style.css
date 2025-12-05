@@ -1,0 +1,210 @@
+/* Base styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #eef2f7;
+    color: #1f2937;
+    padding: 20px;
+}
+
+
+/* Header styling */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.site-heading {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.site-heading .quickbuy {
+    color: #070707;
+}
+
+.site-heading .flipkart {
+    color: #0967da;
+}
+
+.site-heading .amazon {
+    color: #cb432b;
+}
+
+.search-wrapper input {
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 2px solid #cbd5e1;
+    font-size: 16px;
+    width: 320px;
+    outline: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Categories grid */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.category-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding-bottom: 12px;
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.category-card h3 {
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+}
+
+
+/* Buttons below each card */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding-bottom: 12px;
+}
+
+.amazon-btn {
+    background: #ef4444;
+    color: white;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.amazon-btn:hover {
+    background: #dc2626;
+}
+
+.flipkart-btn {
+    background: #2563eb;
+    color: white;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.flipkart-btn:hover {
+    background: #1e40af;
+}
+
+
+/* Footer */
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer .designer {
+    font-weight: 700;
+    color: #f59e0b;
+}
+
+
+/* --------------- FORM PAGE STYLING ---------------- */
+
+.form-container {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #070707;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.form-group input[type="text"],
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1.5px solid #cbd5e1;
+    font-size: 15px;
+    outline: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus {
+    border-color: #0967da;
+    box-shadow: 0 2px 8px rgba(0, 102, 219, 0.2);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
